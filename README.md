@@ -84,25 +84,21 @@ public class ShashankChamoli implements BackendEngineer {
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Shashank-Chamol-i&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;count_private=true&amp;include_all_commits=true" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shashank-Chamol-i&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=8" width="42%" />
+  <a href="https://github.com/Shashank-Chamol-i"><img src="./assets/github-stats.svg" width="49%" alt="Public GitHub profile statistics" /></a>
+  <a href="https://github.com/Shashank-Chamol-i?tab=repositories"><img src="./assets/languages.svg" width="49%" alt="Primary languages by public repository count" /></a>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Shashank-Chamol-i&amp;theme=tokyonight&amp;hide_border=true" width="97%" />
+  <a href="https://github.com/Shashank-Chamol-i"><img src="./assets/activity.svg" width="97%" alt="Contribution activity calendar" /></a>
 </div>
+
+## 🏆 GitHub Milestones
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shashank-Chamol-i&amp;theme=tokyo-night&amp;hide_border=true" width="97%" />
+  <a href="https://github.com/Shashank-Chamol-i"><img src="./assets/milestones.svg" width="97%" alt="Public GitHub milestones" /></a>
 </div>
 
-<br/>
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Shashank-Chamol-i&amp;theme=tokyonight&amp;no-frame=true&amp;row=1&amp;column=7" width="97%" />
-</div>
+*Public profile snapshot from December 26, 2026. Visit [my GitHub profile](https://github.com/Shashank-Chamol-i) for live activity and statistics.*
 
 <br/>
 
