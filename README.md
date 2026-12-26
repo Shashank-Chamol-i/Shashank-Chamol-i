@@ -108,23 +108,13 @@ public class ShashankChamoli implements BackendEngineer {
 
 ## 📌 Featured Projects
 
-<div align="center">
-
-<a href="#">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shashank-Chamol-i&repo=ecommerce-application&theme=tokyonight&hide_border=true" width="48%" />
-</a>
-<a href="#">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shashank-Chamol-i&repo=ride-sharing-system&theme=tokyonight&hide_border=true" width="48%" />
-</a>
-
-</div>
-
 | Project | Description | Stack |
 |---|---|---|
-| 🛒 **E-Commerce Application** | Microservices-based platform with secure auth, order & inventory management | Spring Boot, JPA, Spring Security, MySQL |
-| 🚕 **Ride-Sharing System** | Backend architecture for real-time ride matching and dispatch management | Java, Spring Boot, REST APIs |
-
-<br/>
+| [AI-Powered Ticket Automation System](https://github.com/Shashank-Chamol-i/AI-Powered-Ticket-Automation-System) | Support ticket management with AI-assisted categorization, priority prediction, conversation summaries, and role-based dashboards. | Java, Spring Boot, Spring AI, PostgreSQL, Docker |
+| [BriefReady](https://github.com/Shashank-Chamol-i/BriefReady) | Turns client requests into editable scope briefs, verifies quoted requirements, and collects client clarifications. | Java, Spring Boot, H2, Groq, HTML/CSS/JavaScript |
+| [Real-Time Auction System](https://github.com/Shashank-Chamol-i/Real-Time-Auction-System) | Orchestrates auction lifecycles, bidding, wallet reservations and settlement, with real-time events. | Java, Spring Boot, JPA, MySQL, WebSocket |
+| [Ride Sharing System](https://github.com/Shashank-Chamol-i/Ride-Sharing-System) | A ride-request prototype with passenger and driver pages, ride lifecycle APIs, and WebSocket notifications. | Java, Spring Boot, JPA, MySQL, WebSocket |
+| [Soul Capsule](https://github.com/Shashank-Chamol-i/Soul-Capusle) | A time-capsule application with scheduled email, public messages, and Gemini-powered emotion analysis. | Java, Spring Boot, JPA, MySQL, Spring Mail, Gemini |
 
 ## 🤝 Connect With Me
 
