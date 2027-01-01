@@ -92,10 +92,10 @@ public class ShashankChamoli implements BackendEngineer {
 <br/>
 
 <a href="https://github.com/Shashank-Chamol-i">
-  <img src="https://github-readme-stats.vercel.app/api?username=Shashank-Chamol-i&amp;show_icons=true&amp;theme=tokyonight" width="49%" alt="GitHub statistics" />
+  <img src="./assets/github-stats.svg" width="49%" alt="Public repository statistics" />
 </a>
 <a href="https://github.com/Shashank-Chamol-i?tab=repositories">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shashank-Chamol-i&amp;layout=compact&amp;theme=tokyonight" width="49%" alt="Top public repository languages" />
+  <img src="./assets/languages.svg" width="49%" alt="Primary languages by public repository count" />
 </a>
 
 <br/>
@@ -106,7 +106,7 @@ public class ShashankChamoli implements BackendEngineer {
 
 </div>
 
-These cards refresh through external services and may be cached. Public repository counts exclude private repositories. See the [GitHub contribution calendar](https://github.com/Shashank-Chamol-i#contributions) for the official activity graph.
+Repository and language cards are local snapshots dated January 1, 2027. The repository badge and streak card use external services and may be cached. Public repository counts exclude private repositories. See the [GitHub contribution calendar](https://github.com/Shashank-Chamol-i#contributions) for the official activity graph.
 
 ## 📌 Featured Projects
 
