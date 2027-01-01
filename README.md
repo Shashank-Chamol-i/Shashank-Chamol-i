@@ -84,23 +84,29 @@ public class ShashankChamoli implements BackendEngineer {
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <a href="https://github.com/Shashank-Chamol-i"><img src="./assets/github-stats.svg" width="49%" alt="Public GitHub profile statistics" /></a>
-  <a href="https://github.com/Shashank-Chamol-i?tab=repositories"><img src="./assets/languages.svg" width="49%" alt="Primary languages by public repository count" /></a>
-</div>
 
-<div align="center">
-  <a href="https://github.com/Shashank-Chamol-i"><img src="./assets/activity.svg" width="97%" alt="Contribution activity calendar" /></a>
-</div>
-
-## 🏆 GitHub Milestones
-
-<div align="center">
-  <a href="https://github.com/Shashank-Chamol-i"><img src="./assets/milestones.svg" width="97%" alt="Public GitHub milestones" /></a>
-</div>
-
-*Public profile snapshot from December 26, 2026. Visit [my GitHub profile](https://github.com/Shashank-Chamol-i) for live activity and statistics.*
+<a href="https://github.com/Shashank-Chamol-i?tab=repositories">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FShashank-Chamol-i&amp;query=%24.public_repos&amp;label=Public%20repositories&amp;color=6DB33F&amp;style=for-the-badge" alt="Public repository count" />
+</a>
 
 <br/>
+
+<a href="https://github.com/Shashank-Chamol-i">
+  <img src="https://github-readme-stats.vercel.app/api?username=Shashank-Chamol-i&amp;show_icons=true&amp;theme=tokyonight" width="49%" alt="GitHub statistics" />
+</a>
+<a href="https://github.com/Shashank-Chamol-i?tab=repositories">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shashank-Chamol-i&amp;layout=compact&amp;theme=tokyonight" width="49%" alt="Top public repository languages" />
+</a>
+
+<br/>
+
+<a href="https://github.com/Shashank-Chamol-i?tab=overview">
+  <img src="https://streak-stats.demolab.com/?user=Shashank-Chamol-i&amp;theme=tokyonight" width="75%" alt="GitHub contribution streak" />
+</a>
+
+</div>
+
+These cards refresh through external services and may be cached. Public repository counts exclude private repositories. See the [GitHub contribution calendar](https://github.com/Shashank-Chamol-i#contributions) for the official activity graph.
 
 ## 📌 Featured Projects
 
